@@ -33,8 +33,6 @@
   <p>
     <img alt="LangChain" style='height:40px; width:40px' src="https://cdn.simpleicons.org/langchain/1C3C3C">
     &nbsp;&nbsp;&nbsp;
-    <img alt="OpenAI" style='height:40px; width:40px' src="https://cdn.simpleicons.org/openai/412991">
-    &nbsp;&nbsp;&nbsp;
     <img alt="Anthropic" style='height:40px; width:40px' src="https://cdn.simpleicons.org/anthropic/D97757">
     &nbsp;&nbsp;&nbsp;
     <img alt="Hugging Face" style='height:40px; width:40px' src="https://cdn.simpleicons.org/huggingface">
