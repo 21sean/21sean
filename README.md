@@ -3,7 +3,7 @@
 ![Maintenance](https://img.shields.io/badge/Maintained%3F-yes-green.svg)
 
 <p>
-  Building production Generative and Agentic AI systems — RAG pipelines, multi-agent orchestration, LLM fine-tuning, evaluation, observability, and MLOps.
+  Building production Generative and Agentic AI systems RAG pipelines, multi-agent orchestration, LLM fine-tuning, evaluation, observability, and MLOps.
 </p>
 
 ## <a href="#"><img src="https://media.tenor.com/GocCvG7hs78AAAAi/rocket-joypixels.gif" height="30"></a> Languages and Frameworks
